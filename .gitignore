@@ -1,0 +1,23 @@
+# Vivado generated files
+*.xpr
+*.jou
+*.log
+*.str
+*.wdb
+*.pb
+*.dcp
+*.rpt
+*.xml
+*.html
+*.cache/
+*.hw/
+*.sim/
+*.runs/
+*.ip_user_files/
+*.srcs/
+.Xil/
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+*.swp
